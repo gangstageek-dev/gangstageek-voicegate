@@ -1,0 +1,17 @@
+# Biometric / personal data — never commit
+enrollment/
+clips/
+queue/
+logs/
+results/
+
+# Downloaded models
+models/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store

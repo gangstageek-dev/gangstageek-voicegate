@@ -1,0 +1,28 @@
+VoiceGate
+Copyright (c) 2026 Juan K. Wilson Jr. / GangstaGeek. MIT License (see LICENSE).
+
+Third-party components are NOT bundled in this repository. setup.sh downloads
+them from their publishers; each remains under its own license:
+
+- sherpa-onnx (runtime library), Copyright the Next-gen Kaldi authors /
+  Xiaomi Corporation. Apache License 2.0.
+  https://github.com/k2-fsa/sherpa-onnx
+
+- Whisper base.en model weights, Copyright (c) 2022 OpenAI. MIT License
+  (OpenAI states Whisper code and model weights are MIT-licensed).
+  ONNX export by the sherpa-onnx project.
+  https://github.com/openai/whisper
+
+- TitaNet-small speaker embedding model, NVIDIA Corporation (NeMo Toolkit).
+  The NVIDIA NGC model card states: "License to use this model is covered by
+  the license of the NeMo Toolkit" (Apache License 2.0). ONNX export
+  (nemo_en_titanet_small.onnx) by the sherpa-onnx project.
+  https://catalog.ngc.nvidia.com/orgs/nvidia/teams/nemo/models/titanet_small
+  Note: some third-party listings label TitaNet variants CC-BY-4.0. Verify
+  current terms on the NGC model card before redistributing weights or
+  building a product on them.
+
+- Python dependencies (numpy, sounddevice) are installed from PyPI under
+  their respective licenses (BSD-style / MIT).
+
+This notice is attribution, not legal advice.
